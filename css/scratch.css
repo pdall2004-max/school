@@ -1,8 +1,12 @@
 /* scratch.css
-   Styles for the from-scratch page (no Bootstrap). */
+Styles for the from-scratch page (no Bootstrap). */
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -81,6 +85,31 @@ body {
   color: #c9d6ea;
 }
 
+/* Jump bar (on-page anchors) */
+.jump-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dde3ee;
+  padding: 12px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.jump-label {
+  color: #5a6b85;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.jump-bar a {
+  color: #1f5fbf;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+.jump-bar a:hover {
+  text-decoration: underline;
+}
+
 /* Feature section */
 .feature {
   display: flex;
@@ -115,6 +144,85 @@ body {
 
 .feature-text p {
   font-size: 18px;
+}
+
+/* Content panels (list, video, chart) */
+.panel {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 40px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  scroll-margin-top: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 30px;
+  color: #0b1f3a;
+}
+
+/* Nested list */
+.steps {
+  font-size: 18px;
+  padding-left: 24px;
+}
+
+.steps > li {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #12305a;
+}
+
+.steps ul {
+  list-style-type: square;
+  font-weight: normal;
+  color: #2b2b2b;
+  margin-top: 6px;
+}
+
+/* YouTube video */
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Tableau chart */
+.chart-box {
+  width: 100%;
+  height: 850px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #dde3ee;
+}
+
+.chart-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.back-to-top {
+  text-align: right;
+  margin: 0 0 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.back-to-top a {
+  color: #1f5fbf;
 }
 
 /* Tiles */
@@ -198,5 +306,13 @@ body {
   .top-links a {
     margin-left: 0;
     margin-right: 16px;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+
+  .chart-box {
+    height: 600px;
   }
 }
