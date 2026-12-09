@@ -1,0 +1,202 @@
+/* scratch.css
+   Styles for the from-scratch page (no Bootstrap). */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f5f7fb;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* Top bar */
+.top-bar {
+  background-color: #0b1f3a;
+  color: #ffffff;
+  padding: 14px 0;
+}
+
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo span {
+  font-weight: normal;
+  font-size: 14px;
+  color: #f2b43c;
+  margin-left: 8px;
+}
+
+.top-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+}
+
+.top-links a:hover {
+  border-bottom: 2px solid #f2b43c;
+}
+
+/* Banner */
+.banner {
+  background-color: #12305a;
+  color: #ffffff;
+  text-align: center;
+  padding: 70px 0 60px;
+}
+
+.banner h1 {
+  margin: 0 0 10px;
+  font-size: 48px;
+  letter-spacing: 1px;
+}
+
+.banner p {
+  margin: 0;
+  font-size: 20px;
+  color: #c9d6ea;
+}
+
+/* Feature section */
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 60px 0;
+}
+
+.feature-photo {
+  flex: 1;
+}
+
+.feature-photo img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 8px solid #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transform: rotate(-2deg);
+}
+
+.feature-text {
+  flex: 1.2;
+}
+
+.feature-text h2 {
+  font-size: 34px;
+  color: #0b1f3a;
+  margin-top: 0;
+}
+
+.feature-text p {
+  font-size: 18px;
+}
+
+/* Tiles */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.tile {
+  padding: 28px;
+  border-radius: 12px;
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.tile h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.tile-galaxy {
+  background-color: #0b1f3a;
+  border-top: 6px solid #f2b43c;
+}
+
+.tile-sports {
+  background-color: #12305a;
+}
+
+.tile-games {
+  background-color: #1f5fbf;
+}
+
+.tile-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #f2b43c;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.tile-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.bottom-bar {
+  background-color: #0b1f3a;
+  color: #c9d6ea;
+  text-align: center;
+  padding: 24px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.bottom-bar p {
+  margin: 6px 0;
+}
+
+.bottom-bar a {
+  color: #ffffff;
+}
+
+/* Small screens */
+@media (max-width: 800px) {
+  .feature {
+    flex-direction: column;
+  }
+
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .banner h1 {
+    font-size: 36px;
+  }
+
+  .top-links a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+}

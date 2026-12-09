@@ -1,0 +1,194 @@
+/* quiz.css - styles for the Star Wars trivia web app */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #05070d;
+  color: #e8eefc;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.app-header,
+.app-footer {
+  padding: 16px 24px;
+}
+
+.app-footer {
+  text-align: center;
+  margin-top: auto;
+}
+
+.back-link,
+.app-footer a {
+  color: #ffe81f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover,
+.app-footer a:hover {
+  text-decoration: underline;
+}
+
+.app {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.panel {
+  width: 100%;
+  max-width: 640px;
+  background: rgba(12, 18, 34, 0.88);
+  border: 1px solid rgba(255, 232, 31, 0.35);
+  border-radius: 16px;
+  padding: 40px 36px;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(80, 140, 255, 0.15);
+}
+
+.hidden { display: none; }
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  color: #8fb3ff;
+  margin: 0 0 8px;
+}
+
+h1 {
+  color: #ffe81f;
+  font-size: 44px;
+  margin: 0 0 12px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 24px 0;
+  line-height: 1.35;
+}
+
+.intro {
+  font-size: 18px;
+  color: #c9d4ee;
+}
+
+.best {
+  margin-top: 18px;
+  color: #8fb3ff;
+  font-size: 14px;
+}
+
+.btn {
+  margin-top: 20px;
+  background: #ffe81f;
+  color: #05070d;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 34px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 232, 31, 0.6);
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #8fb3ff;
+}
+
+.progress-bar {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #4da3ff, #7cf3ff);
+  transition: width 0.3s;
+}
+
+.answers {
+  display: grid;
+  gap: 12px;
+}
+
+.answer {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e8eefc;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 17px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.answer:hover:not(:disabled) {
+  background: rgba(77, 163, 255, 0.18);
+  border-color: #4da3ff;
+}
+
+.answer:disabled { cursor: default; }
+
+.answer.correct {
+  background: rgba(46, 204, 113, 0.25);
+  border-color: #2ecc71;
+  box-shadow: 0 0 12px rgba(46, 204, 113, 0.5);
+}
+
+.answer.wrong {
+  background: rgba(231, 76, 60, 0.25);
+  border-color: #e74c3c;
+  box-shadow: 0 0 12px rgba(231, 76, 60, 0.5);
+}
+
+.feedback {
+  min-height: 24px;
+  margin: 18px 0 0;
+  font-size: 16px;
+  color: #c9d4ee;
+}
+
+.final-score {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+@media (max-width: 520px) {
+  .panel { padding: 28px 20px; }
+  h1 { font-size: 34px; }
+  h2 { font-size: 20px; }
+}
